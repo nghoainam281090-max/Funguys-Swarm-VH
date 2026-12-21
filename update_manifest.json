@@ -2,30 +2,34 @@
   "schema_version": 1,
   "game_name": "Funguys_Swarm",
   "display_name": "Funguys Swarm",
-  "version": "v1.1.0",
+  "version": "v1.1.1",
   "release_date": "2026-12-21",
   "game_version_supported": "v1.1 (Full Release)",
   "changelog": [
-    "Phát hành bản Việt hóa hoàn chỉnh đầu tiên cho Funguys Swarm v1.1 Full Release (2.618 chuỗi độc nhất / 2.866 dòng trên 65 bảng, 0 lỗi thẻ, 100% Unicode NFC).",
-    "Vá chuẩn 13 file Font UE5 (.ufont) đạt 134/134 ký tự tiếng Việt và bảo toàn 100% icon PUA gốc.",
-    "Biên tập toàn bộ 305 dòng hội thoại cốt truyện (Vua Lửa, Greenbeard, Thợ Rèn Hổ Phách, Mộc Linh), chuẩn hóa Glossary và giữ nguyên tên riêng Vũ khí/Kỹ năng/Di Vật/Boss phụ.",
-    "Đóng gói chuẩn Launcher GUI v4.2 (tự nhận ~mods không cần -fileopenlog, hỗ trợ Snapshot/Rollback và Auto-Update 1 chạm)."
+    "Giữ nguyên tên nút 'Crossover' (không dịch thành 'Giao thoa').",
+    "Bổ sung dòng ghi công & bảo hộ tác quyền '| Việt hóa bởi Nguyễn Nam Indie' ở dòng bản quyền giống Coral Island.",
+    "Chèn khối Credit 'Bản Việt Hóa — Nguyễn Nam Indie' (2,618 dòng) ngay ĐẦU màn hình Credits (DT_CreditRegistry.uasset/.uexp) giống DT_CreditSWAG của Coral Island.",
+    "Đổi nhãn lựa chọn ngôn ngữ 'Bahasa Indonesia' trong Settings thành 'Tiếng Việt' (WBP_LanguageSettingTab.uasset/.uexp) và cập nhật toàn bộ hướng dẫn.",
+    "Đồng bộ toàn bộ xưng hô Greenbeard -> Người chơi từ 'Ta – bạn' sang 'Ta – cậu' (20 dòng thoại, gồm cả Cutscene).",
+    "Sweep & đồng bộ 189 dòng thuật ngữ toàn game: chuẩn hóa Bravery -> 'Dũng Cảm', Flameguard -> 'Hộ Vệ Lửa', Active -> 'Đang bật', Dash/Revive Charge -> 'Lượt Lướt / Lượt Hồi Sinh', giữ nguyên EN các loại Token (Re-Roll / Banish / Lock / Disable Token), thống nhất Đậu XP / Cộng dồn / Dấu Ấn / Hiệu ứng xấu / Đạn / Đòn đánh vũ khí, và dịch đồng bộ 100% tên Kỹ năng, Thẻ bị động & Quái (Cave Fruit -> Quả Hang Động, Touch Charger -> Quái Húc, Ghostpepper -> Ớt Ma, Pomegrenades -> Lựu Bom...).",
+    "Sửa 8 dòng UI từ đơn đa nghĩa dựa trên ngôn ngữ gốc song song (source_alt): Wave -> 'Vẫy tay', Pet -> 'Vuốt ve', Treelings Saved -> 'Mộc Linh đã cứu', Facet -> 'Biến thể', RUN -> 'CHẠY', Spray? -> 'Xịt nước?', Starpath Progress! -> 'Tiến trình Đường Tinh Tú!', Lv. -> 'Cấp'.",
+    "Nâng cấp Launcher GUI v4.2+ hiển thị thêm số lượng từ gốc đã dịch sạch (16,047 từ trên 2,618 chuỗi độc nhất, đã lọc bỏ thẻ RichText) cạnh số dòng trên thẻ nổi bật và bảng thống kê sidebar, kèm gia cố an toàn gỡ cài đặt/nâng cấp/SHA-256."
   ],
   "patch_zip": {
-    "filename": "Funguys_Swarm_VietHoa_v1.1.0_Manual.zip",
-    "size_bytes": 1608268,
-    "sha256": "686bda86eea5f0b0771cdc353a185595c9c7a607f0d10c9ad4cc8a3059beb0e1",
+    "filename": "Funguys_Swarm_VietHoa_v1.1.1_Manual.zip",
+    "size_bytes": 1626812,
+    "sha256": "e5abca928f89e17ccca73325d4f8414ab635581d49744bfbb01c83f903053995",
     "download_urls": [
-      "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/download/v1.1.0/Funguys_Swarm_VietHoa_v1.1.0_Manual.zip",
+      "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/download/v1.1.1/Funguys_Swarm_VietHoa_v1.1.1_Manual.zip",
       "https://drive.usercontent.google.com/download?id=1TmGTxosloEntsnlc1NVxV0iyDe1-9H-2&export=download&confirm=t"
     ]
   },
   "installer_exe": {
-    "filename": "Funguys_Swarm_VietHoa_v1.1.0_Installer.exe",
-    "size_bytes": 33947641,
-    "sha256": "8007a9412b66e60e10e5578c289ec472aecd37dbc0414a2515fdb1614edec113",
+    "filename": "Funguys_Swarm_VietHoa_v1.1.1_Installer.exe",
+    "size_bytes": 33971788,
+    "sha256": "80552a89237bc390471960147d887637f88f0119776e876bffa226c42c80de31",
     "download_urls": [
-      "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/download/v1.1.0/Funguys_Swarm_VietHoa_v1.1.0_Installer.exe",
+      "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/download/v1.1.1/Funguys_Swarm_VietHoa_v1.1.1_Installer.exe",
       "https://drive.usercontent.google.com/download?id=1NWibCKQjD2PQUk3aE_Ocz9d0glqhCQQT&export=download&confirm=t"
     ]
   },
