@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "game_name": "Funguys_Swarm",
+  "display_name": "Funguys Swarm",
+  "version": "v1.1.0",
+  "release_date": "2026-12-21",
+  "game_version_supported": "v1.1 (Full Release)",
+  "changelog": [
+    "Phát hành bản Việt hóa hoàn chỉnh đầu tiên cho Funguys Swarm v1.1 Full Release (2.618 chuỗi độc nhất / 2.866 dòng trên 65 bảng, 0 lỗi thẻ, 100% Unicode NFC).",
+    "Vá chuẩn 13 file Font UE5 (.ufont) đạt 134/134 ký tự tiếng Việt và bảo toàn 100% icon PUA gốc.",
+    "Biên tập toàn bộ 305 dòng hội thoại cốt truyện (Vua Lửa, Greenbeard, Thợ Rèn Hổ Phách, Mộc Linh), chuẩn hóa Glossary và giữ nguyên tên riêng Vũ khí/Kỹ năng/Di Vật/Boss phụ.",
+    "Đóng gói chuẩn Launcher GUI v4.2 (tự nhận ~mods không cần -fileopenlog, hỗ trợ Snapshot/Rollback và Auto-Update 1 chạm)."
+  ],
+  "patch_zip": {
+    "filename": "Funguys_Swarm_VietHoa_v1.1.0_Manual.zip",
+    "size_bytes": 1608268,
+    "sha256": "686bda86eea5f0b0771cdc353a185595c9c7a607f0d10c9ad4cc8a3059beb0e1",
+    "download_urls": [
+      "https://github.com/nghoainam281090-max/Funguys-Swarm/releases/download/v1.1.0/Funguys_Swarm_VietHoa_v1.1.0_Manual.zip",
+      "https://drive.usercontent.google.com/download?id=1TmGTxosloEntsnlc1NVxV0iyDe1-9H-2&export=download&confirm=t"
+    ]
+  },
+  "installer_exe": {
+    "filename": "Funguys_Swarm_VietHoa_v1.1.0_Installer.exe",
+    "size_bytes": 33947641,
+    "sha256": "8007a9412b66e60e10e5578c289ec472aecd37dbc0414a2515fdb1614edec113",
+    "download_urls": [
+      "https://github.com/nghoainam281090-max/Funguys-Swarm/releases/download/v1.1.0/Funguys_Swarm_VietHoa_v1.1.0_Installer.exe",
+      "https://drive.usercontent.google.com/download?id=1NWibCKQjD2PQUk3aE_Ocz9d0glqhCQQT&export=download&confirm=t"
+    ]
+  },
+  "release_page_url": "https://github.com/nghoainam281090-max/Funguys-Swarm/releases/latest"
+}
