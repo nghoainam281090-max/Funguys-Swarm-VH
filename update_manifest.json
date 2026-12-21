@@ -16,7 +16,7 @@
     "size_bytes": 1608268,
     "sha256": "686bda86eea5f0b0771cdc353a185595c9c7a607f0d10c9ad4cc8a3059beb0e1",
     "download_urls": [
-      "https://github.com/nghoainam281090-max/Funguys-Swarm/releases/download/v1.1.0/Funguys_Swarm_VietHoa_v1.1.0_Manual.zip",
+      "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/download/v1.1.0/Funguys_Swarm_VietHoa_v1.1.0_Manual.zip",
       "https://drive.usercontent.google.com/download?id=1TmGTxosloEntsnlc1NVxV0iyDe1-9H-2&export=download&confirm=t"
     ]
   },
@@ -25,9 +25,9 @@
     "size_bytes": 33947641,
     "sha256": "8007a9412b66e60e10e5578c289ec472aecd37dbc0414a2515fdb1614edec113",
     "download_urls": [
-      "https://github.com/nghoainam281090-max/Funguys-Swarm/releases/download/v1.1.0/Funguys_Swarm_VietHoa_v1.1.0_Installer.exe",
+      "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/download/v1.1.0/Funguys_Swarm_VietHoa_v1.1.0_Installer.exe",
       "https://drive.usercontent.google.com/download?id=1NWibCKQjD2PQUk3aE_Ocz9d0glqhCQQT&export=download&confirm=t"
     ]
   },
-  "release_page_url": "https://github.com/nghoainam281090-max/Funguys-Swarm/releases/latest"
+  "release_page_url": "https://github.com/nghoainam281090-max/Funguys-Swarm-VH/releases/latest"
 }
